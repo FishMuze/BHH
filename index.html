@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LUMINU — Cybersecurity Solutions</title>
+    <meta name="description" content="Your trusted partner in cybersecurity solutions. See the Unseen, Secure the Unknown." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#">LUMINU</a>
+        <nav class="nav" aria-label="Primary">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+          <ul id="nav-menu" class="nav-menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#solutions">Solutions</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <video class="hero-video" autoplay muted loop playsinline aria-hidden="true">
+          <source src="./images/bg.mp4" type="video/mp4" />
+        </video>
+        <div class="container hero-inner">
+          <div class="hero-grid">
+            <div class="hero-left">
+              <h1 class="hero-title gradient-text">Your trusted partner in<br />cybersecurity solutions.</h1>
+              <p class="hero-sub">See the Unseen, Secure the Unknown</p>
+              <div class="actions">
+                <a class="btn primary" href="#solutions">Get Started</a>
+                <a class="btn" href="#contact">Contact Us</a>
+              </div>
+            </div>
+            <div class="hero-right"></div>
+          </div>
+        </div>
+        <div class="hero-bg" aria-hidden="true"></div>
+      </section>
+
+      <!-- CyberVoyage-like fixed viewport overlapping cards -->
+      <section id="experience" class="section experience">
+        <div class="container experience-grid">
+          <div class="exp-left">
+            <h2>Professional Experience</h2>
+            <p class="section-lead">Scroll to see roles, the card stays fixed.</p>
+
+            <div class="exp-item">
+              <h3>Security Consultant</h3>
+              <p>Offensive security projects and red team simulations.</p>
+            </div>
+            <div class="exp-item">
+              <h3>AppSec Engineer</h3>
+              <p>Shift‑left security, pipeline hardening, and SDLC controls.</p>
+            </div>
+            <div class="exp-item">
+              <h3>Threat Hunter</h3>
+              <p>Detections engineering and incident investigations.</p>
+            </div>
+            <div class="exp-item">
+              <h3>Blue Team Lead</h3>
+              <p>Response playbooks and purple‑team program building.</p>
+            </div>
+          </div>
+
+          <div class="exp-right">
+            <div class="exp-viewport">
+              <div class="exp-stage">
+                <article class="exp-card" data-index="0">
+                  <h4>Security Consultant</h4>
+                  <p>End‑to‑end penetration testing across Web, API, and network; exploitable findings with actionable remediation.</p>
+                </article>
+                <article class="exp-card" data-index="1">
+                  <h4>AppSec Engineer</h4>
+                  <p>Threat modeling, SAST/DAST orchestration, and developers enablement to reduce mean‑time‑to‑remediate.</p>
+                </article>
+                <article class="exp-card" data-index="2">
+                  <h4>Threat Hunter</h4>
+                  <p>Signal enrichment, hypothesis‑driven hunts, and rapid triage to surface stealthy adversary behaviors.</p>
+                </article>
+                <article class="exp-card" data-index="3">
+                  <h4>Blue Team Lead</h4>
+                  <p>Own runbooks and tabletop exercises, maturing response with measurable improvements.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="solutions" class="section features overlap">
+        <div class="container overlap-grid">
+          <div class="overlap-left">
+            <h2>Services</h2>
+            <p class="section-lead">Empowering Security Through Precision, Expertise, and Innovation.</p>
+            <p>At VulnRecon Security, we go beyond traditional assessments — we deliver end-to-end cybersecurity expertise designed to identify, exploit, and secure vulnerabilities before attackers do. Every service is backed by real-world experience, deep technical insight, and a commitment to actionable results.</p>
+
+            
+          </div>
+          <div class="overlap-right">
+            <div class="exp-viewport">
+              <div class="exp-stage">
+                <article class="exp-card" data-index="0">
+                  <div class="media" style="background-image:url('./images/service-penetration.jpg');"></div>
+                  <span class="kicker">01</span>
+                  <h3>Penetration Testing</h3>
+                  <p>Identify and exploit vulnerabilities in your Web, API, and Network systems before attackers do.</p>
+                </article>
+                <article class="exp-card" data-index="1">
+                  <div class="media" style="background-image:url('./images/service-vuln.jpg');"></div>
+                  <span class="kicker">02</span>
+                  <h3>Vulnerability Analysis</h3>
+                  <p>Detect, prioritize, and remediate system flaws to strengthen your overall security posture.</p>
+                </article>
+                <article class="exp-card" data-index="2">
+                  <div class="media" style="background-image:url('./images/service-osint.jpg');"></div>
+                  <span class="kicker">03</span>
+                  <h3>OSINT</h3>
+                  <p>Uncover publicly exposed information that could be used against your organization.</p>
+                </article>
+                <article class="exp-card" data-index="3">
+                  <div class="media" style="background-image:url('./images/service-ad.jpg');"></div>
+                  <span class="kicker">04</span>
+                  <h3>Active Directory Security Assessment</h3>
+                  <p>Secure your internal infrastructure by finding misconfigurations and privilege escalation risks.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="container">
+          <h2>About Us</h2>
+          <p>At VulnRecon Security, we specialize in proactive cybersecurity, identifying vulnerabilities before attackers do. Our expert team transforms hidden risks into actionable insights, empowering organizations to stay secure, compliant, and resilient in an ever-evolving threat landscape. See the unseen. Secure the unknown.</p>
+          <div class="actions">
+            <a class="btn" href="#contact">Read More</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Scroll-based overlapping sticky cards section -->
+      <section id="sticky-cards" class="section overlap">
+        <div class="container overlap-grid">
+          <div class="overlap-left">
+            <h2>Why Us?</h2>
+            <p class="section-lead">Reasons teams trust our approach.</p>
+          </div>
+          <div class="overlap-right">
+            <div class="card-stack" aria-hidden="true">
+              <article class="o-card" data-index="0">
+                <h4>Card 1 — Threat Modeling</h4>
+                <p>Map out assets, entry points, and likely adversaries to prioritize defenses.</p>
+              </article>
+              <article class="o-card" data-index="1">
+                <h4>Card 2 — Continuous Testing</h4>
+                <p>Integrate security checks into CI to catch issues before they reach users.</p>
+              </article>
+              <article class="o-card" data-index="2">
+                <h4>Card 3 — Real-time Monitoring</h4>
+                <p>Stream logs and events into detection pipelines to surface anomalies fast.</p>
+              </article>
+              <article class="o-card" data-index="3">
+                <h4>Card 4 — Post-incident Reviews</h4>
+                <p>Analyze root causes and codify remediations to prevent regressions.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="why" class="section why">
+        <div class="container">
+          <h2>Why LUMINU?</h2>
+          <p class="section-lead">Your Privacy is our priority</p>
+          <div class="grid grid-3">
+            <article class="card">
+              <h3>Expertise That Matters</h3>
+              <p>Seasoned professionals with real-world experience deliver tailored, industry-specific solutions that truly protect.</p>
+            </article>
+            <article class="card">
+              <h3>Actionable Insights</h3>
+              <p>Comprehensive reports with clear, step-by-step remediation guidance to strengthen defenses effectively.</p>
+            </article>
+            <article class="card">
+              <h3>Proven Reliability</h3>
+              <p>Trusted by organizations across multiple domains for consistent, high-quality security assessments.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="always-connected" class="section features-alt">
+        <div class="container">
+          <h2>Always Connected</h2>
+          <div class="grid grid-3">
+            <article class="card">
+              <h3>Two-factor</h3>
+              <p>Enhance account security with robust multi-factor authentication support.</p>
+            </article>
+            <article class="card">
+              <h3>Data encryption</h3>
+              <p>Protect data at rest and in transit with modern encryption standards.</p>
+            </article>
+            <article class="card">
+              <h3>Text alerts</h3>
+              <p>Receive real-time notifications on important security events.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="cta" class="section cta">
+        <div class="container">
+          <h2>Ready to get started?</h2>
+          <p>Let’s secure your digital future — one vulnerability at a time.</p>
+          <div class="actions">
+            <a class="btn primary" href="#contact">Contact Us</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container">
+          <h2>Contact</h2>
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+            <button class="btn primary" type="submit">Send</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <section class="footer-brand">
+          <a class="logo" href="#">LUMINU</a>
+          <p>© <span id="year"></span> by Luminu. Built as a Wix Studio-inspired static site.</p>
+        </section>
+        <section class="footer-newsletter">
+          <h4>Join our newsletter</h4>
+          <form id="newsletter-form" class="newsletter-form" novalidate>
+            <div class="field">
+              <label class="sr-only" for="newsletter-email">Email</label>
+              <input id="newsletter-email" name="email" type="email" placeholder="Email" required />
+            </div>
+            <label class="checkbox">
+              <input id="newsletter-consent" type="checkbox" required />
+              <span>Yes, subscribe me to your newsletter</span>
+            </label>
+            <button class="btn primary" type="submit">Submit</button>
+            <p class="newsletter-status" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+        <section class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#solutions">Solutions</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </section>
+        <section class="footer-social">
+          <h4>Social</h4>
+          <ul>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+          </ul>
+        </section>
+        <section class="footer-contact">
+          <h4>Contact</h4>
+          <address>
+            BTM Layout, Bengaluru India, Pin: 560029<br />
+            <a href="mailto:muzeebnadaf4@gmail.com">muzeebnadaf4@gmail.com</a><br />
+            <a href="tel:+918217309717">Tel: +91 8217309717</a>
+          </address>
+        </section>
+        <section class="footer-policy">
+          <h4>Policy</h4>
+          <ul>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Accessibility Statement</a></li>
+          </ul>
+        </section>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+  </html>
+
+
